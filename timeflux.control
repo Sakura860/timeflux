@@ -1,0 +1,5 @@
+# timeflux extension
+comment = 'TimeFlux+: Advanced Time-Series Storage Engine'
+default_version = '1.0'
+module_pathname = '$libdir/timeflux'
+relocatable = true

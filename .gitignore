@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.so
+*.dylib
+
+# Test artifacts
+regression.diffs
+regression.out
+test/results/
+results/
+tf_metrics/
+tf_ingest_only/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
